@@ -11,7 +11,7 @@
 - [Pydantic V2](https://docs.pydantic.dev/latest/)
 - [Pydantic V1 legacy](https://docs.pydantic.dev/latest/migration/#continue-using-pydantic-v1-features)
 - [attrs](https://www.attrs.org/en/stable/)
-- [msgspec](https://jcristharif.com/msgspec/)
+- [msgspec](https://msgspec.dev/)
 - [dataclasses](https://docs.python.org/3/library/dataclasses.html) from the Python standard library
 
 Diagrams are rendered using the [Graphviz](https://graphviz.org/) library. We also support [D2](https://d2lang.com/) as an alternative output format.

@@ -1,4 +1,4 @@
-"""Example struct classes using [msgspec](https://jcristharif.com/msgspec/)."""
+"""Example struct classes using [msgspec](https://msgspec.dev/)."""
 
 from datetime import datetime
 from enum import Enum
